@@ -34,7 +34,7 @@ window.RERA_NO = "TNRERA/35/LO/4164/2026";
 window.UNIT_1_TYPE = "Few Left";
 window.UNIT_1_TITLE = window.UNIT_1_TYPE;
 window.UNIT_1_SIZE = "700 Sq.ft.";
-window.UNIT_1_PRICE = "₹32 Lakhs* Onwards";
+window.UNIT_1_PRICE = "On Request";
 
 window.UNIT_2_TYPE = "Available";
 window.UNIT_2_TITLE = window.UNIT_2_TYPE;
